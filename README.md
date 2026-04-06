@@ -119,3 +119,22 @@ python3 -m tests.test_main
 * Improve SQL parsing robustness
 * Add more comprehensive test coverage
 
+---
+
+## AI Usage Disclosure
+
+This project made use of AI tools (OpenAI) to assist with development and documentation.
+
+AI was used for:
+* Explaining Python errors and debugging issues
+* Clarifying system design and architecture
+* Suggesting testing strategies and edge cases
+* Improving clarity of presentation (PPT and scripts)
+
+Author contributions:
+
+All core implementation, including:
+
+* Writing Python modules
+* Designing system architecture
+* Running tests and verifying outputs
